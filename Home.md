@@ -1,2 +1,7 @@
 Welcome to the hello-world wiki!
-Hello!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Hello!!!!!!!
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
